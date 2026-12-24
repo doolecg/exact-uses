@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "exactuses",
+  "version": "${version}",
+  "name": "Exact Uses",
+  "description": "Shows how many uses an item has left as a number, just above the durability bar.",
+  "authors": ["doolecg"],
+  "license": "MIT",
+  "icon": "exactuses_icon.png",
+  "environment": "client",
+  "mixins": ["exactuses.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~${minecraft_version}",
+    "java": ">=25"
+  }
+}

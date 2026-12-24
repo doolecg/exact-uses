@@ -1,0 +1,21 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="MIT"
+
+[[mods]]
+modId="exactuses"
+version="${version}"
+displayName="Exact Uses"
+authors="doolecg"
+iconFile="exactuses_icon.png"
+description='''Shows how many uses an item has left as a number, just above the durability bar.'''
+
+[[mixins]]
+config="exactuses.mixins.json"
+
+[[dependencies.exactuses]]
+    modId="minecraft"
+    type="required"
+    versionRange="[${minecraft_version}]"
+    ordering="NONE"
+    side="CLIENT"
